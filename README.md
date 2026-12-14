@@ -47,6 +47,8 @@ Versiones declaradas: URP 17.3.0, Input System 1.20.0, Netcode for GameObjects 2
 
 Los resultados ejecutados se guardan en `Documentation/runtime-verification.txt`; las capturas de menú, partida y resultados están en `Documentation/Evidence`. `windows-build.txt` registra el resultado real de BuildPipeline. Los errores encontrados durante desarrollo se corrigieron antes de repetir las pruebas. Consulta estos registros para distinguir lo comprobado de lo pendiente; una revisión visual no sustituye una prueba en el equipo receptor.
 
+Resultado final: **63 comprobaciones PASS, cero FAIL y cero errores de ejecución registrados** en Play Mode. Windows x64 se compiló correctamente con cero errores. Una copia completa sin Library se abrió, importó y compiló en otra carpeta con Unity batchmode, que terminó con código 0. El ejecutable se abrió y se comprobaron selección, Jugar, Menú y Salir. La ventana es redimensionable; la resolución inicial para nuevas preferencias es 1100 × 650. Los registros `portability-verification.txt`, `windows-runtime-verification.txt` y `archive-verification.txt` detallan el alcance real de esas comprobaciones.
+
 La verificación de Play Mode utiliza un teclado virtual del Input System para recorrer los mismos componentes de entrada y movimiento. La recolección se comprueba mediante los triggers físicos al colocar al jugador sobre los cristales; no certifica una partida completa recorrida manualmente. Se ejercitan los eventos OnClick de reinicio y menú. Salir termina el ejecutable y en el editor detiene Play Mode.
 
 ## Preparación para la siguiente etapa

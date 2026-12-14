@@ -1,0 +1,7 @@
+Entradas: 570
+FBX de personajes: 6
+Archivos meta: 261
+Archivos requeridos ausentes: 0
+Carpetas excluidas presentes: 0
+Integridad RAR: PASS (rar t, código 0).
+Integridad ZIP Windows: PASS (WinRAR t, código 0).

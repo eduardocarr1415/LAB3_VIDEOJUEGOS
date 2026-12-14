@@ -1,0 +1,10 @@
+PASS Compilación Windows x64 con cero errores (ver windows-build.txt).
+PASS Arranque del ejecutable y menú visibles.
+PASS Selección de SkeletonZombie y actualización del retrato.
+PASS Botón Jugar abre arena con personaje y marcador 0/6.
+PASS Botón Menú regresa a selección.
+PASS Botón Salir cierra el proceso del ejecutable.
+Los controles y la ronda completa se verificaron automáticamente en Play Mode; no se realizó una partida completa manual en el ejecutable.
+La pulsación sintética de Escape mediante la herramienta de escritorio no confirmó el atajo; se comprobó el regreso con el botón Menú.
+PASS Integridad del ZIP con WinRAR (código 0).
+PASS La versión final abre con ventana redimensionable; al maximizar, menú y partida permanecen completos y legibles. Selección de Arissa y Jugar comprobados en la versión final.

@@ -1,0 +1,4 @@
+Succeeded
+Errores: 0
+Tamaño: 131463083
+C:\Users\soyel\CrystalForest_Entregas\Windows\Crystal Forest.exe

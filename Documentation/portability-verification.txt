@@ -1,0 +1,6 @@
+PASS Apertura e importación en carpeta distinta sin Library preexistente.
+Carpeta: C:\Users\soyel\CrystalForest_Entregas\Verificacion\lab3p2
+Unity: 6000.3.26f1; -batchmode -nographics -quit.
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0
+No equivale a prueba visual en otro equipo.

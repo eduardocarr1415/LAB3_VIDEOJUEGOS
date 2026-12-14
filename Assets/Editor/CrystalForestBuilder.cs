@@ -89,7 +89,8 @@ public static class CrystalForestBuilder
         if (!events.GetComponent<InputSystemUIInputModule>()) events.gameObject.AddComponent<InputSystemUIInputModule>();
         events.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
         PlayerSettings.productName = "Crystal Forest"; PlayerSettings.companyName = "Laboratorio 3";
-        PlayerSettings.defaultScreenWidth = 1280; PlayerSettings.defaultScreenHeight = 720;
+        PlayerSettings.defaultScreenWidth = 1100; PlayerSettings.defaultScreenHeight = 650;
+        PlayerSettings.resizableWindow = true;
         PlayerSettings.fullScreenMode = FullScreenMode.Windowed;
         EditorBuildSettings.scenes = new[]{new EditorBuildSettingsScene("Assets/Arena.unity",true)};
         EditorSceneManager.SaveScene(scene);
@@ -366,6 +367,8 @@ public static class CrystalForestBuilder
     [MenuItem("Crystal Forest/Compilar Windows x64")]
     public static void BuildWindows()
     {
+        PlayerSettings.defaultScreenWidth = 1100; PlayerSettings.defaultScreenHeight = 650;
+        PlayerSettings.resizableWindow = true;
         var output=Path.GetFullPath("../CrystalForest_Entregas/Windows/Crystal Forest.exe");Directory.CreateDirectory(Path.GetDirectoryName(output));
         var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/Arena.unity"},locationPathName=output,target=BuildTarget.StandaloneWindows64,options=BuildOptions.None});
         File.WriteAllText("Documentation/windows-build.txt",report.summary.result+"\nErrores: "+report.summary.totalErrors+"\nTamaño: "+report.summary.totalSize+"\n"+output);
