@@ -33,3 +33,6 @@
 /Assets/UI/Portrait*.png
 /Assets/UI/Portrait*.png.meta
 /Documentation/automation-error.txt
+# Performance package writes these temporary files during player builds.
+/Assets/Resources/PerformanceTestRun*.json
+/Assets/Resources/PerformanceTestRun*.json.meta

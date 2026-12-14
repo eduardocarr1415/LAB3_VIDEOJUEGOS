@@ -1,6 +1,6 @@
-Entradas: 570
+Entradas: 564
 FBX de personajes: 6
-Archivos meta: 261
+Archivos meta: 258
 Archivos requeridos ausentes: 0
 Carpetas excluidas presentes: 0
 Integridad RAR: PASS (rar t, código 0).
