@@ -1,0 +1,73 @@
+14/12/2026 17:13:33
+PASS Menú inicial visible
+PASS Exactamente seis cristales con ID único
+PASS NetworkManager inactivo durante partida local
+PASS Sin componentes MonoBehaviour perdidos
+PASS Selección y único personaje activo: Arissa
+PASS Avatar Humanoid y root motion desactivado: Arissa
+PASS Estado Idle: Arissa
+INFO Arissa: before=(-3.00, 0.04, -6.00) after=(-3.00, 0.04, -4.20) input=(0.00, 1.00) accept=True canMove=True key=True current=CrystalForestTestKeyboard state=1744665739
+INFO Renderer arissa:Body_Geo: enabled=True bounds=Center: (-3.07, 1.02, -4.15), Extents: (1.10, 1.11, 0.33) scale=(1.08, 1.08, 1.08)
+INFO Renderer arissa:Cloak_Geo: enabled=True bounds=Center: (-3.08, 1.09, -4.21), Extents: (0.43, 0.99, 0.24) scale=(1.08, 1.08, 1.08)
+INFO Renderer arissa:Skirt_Geo: enabled=True bounds=Center: (-3.07, 0.97, -4.16), Extents: (0.27, 0.40, 0.20) scale=(1.08, 1.08, 1.08)
+INFO Renderer arissa:Weapons_Geo: enabled=True bounds=Center: (-3.03, 1.63, -4.38), Extents: (0.13, 0.42, 0.09) scale=(1.08, 1.08, 1.08)
+PASS W mueve y activa Walking: Arissa
+PASS Transición de vuelta a Idle: Arissa
+PASS Flechas desplazan: Arissa
+PASS Colisión con límite: Arissa
+PASS Colisión con suelo: Arissa
+PASS Trigger recolecta un punto: Arissa cristal 0
+PASS Recolección duplicada rechazada: 0
+PASS Marcador actualizado: 0
+PASS Trigger recolecta un punto: Arissa cristal 1
+PASS Recolección duplicada rechazada: 1
+PASS Marcador actualizado: 1
+PASS Trigger recolecta un punto: Arissa cristal 2
+PASS Recolección duplicada rechazada: 2
+PASS Marcador actualizado: 2
+PASS Trigger recolecta un punto: Arissa cristal 3
+PASS Recolección duplicada rechazada: 3
+PASS Marcador actualizado: 3
+PASS Trigger recolecta un punto: Arissa cristal 4
+PASS Recolección duplicada rechazada: 4
+PASS Marcador actualizado: 4
+PASS Trigger recolecta un punto: Arissa cristal 5
+PASS Recolección duplicada rechazada: 5
+PASS Marcador actualizado: 5
+PASS Finalización en seis puntos: Arissa
+PASS Botón reiniciar restaura seis cristales: Arissa
+PASS Botón menú principal
+PASS Selección y único personaje activo: SkeletonZombie
+PASS Avatar Humanoid y root motion desactivado: SkeletonZombie
+PASS Estado Idle: SkeletonZombie
+INFO SkeletonZombie: before=(3.00, 0.04, -6.00) after=(3.00, 0.04, -4.19) input=(0.00, 1.00) accept=True canMove=True key=True current=CrystalForestTestKeyboard state=1744665739
+INFO Renderer skeletonZombie: enabled=True bounds=Center: (2.92, 1.00, -4.16), Extents: (1.53, 1.18, 0.45) scale=(0.93, 0.93, 0.93)
+PASS W mueve y activa Walking: SkeletonZombie
+PASS Transición de vuelta a Idle: SkeletonZombie
+PASS Flechas desplazan: SkeletonZombie
+PASS Colisión con límite: SkeletonZombie
+PASS Colisión con suelo: SkeletonZombie
+PASS Trigger recolecta un punto: SkeletonZombie cristal 0
+PASS Recolección duplicada rechazada: 0
+PASS Marcador actualizado: 0
+PASS Trigger recolecta un punto: SkeletonZombie cristal 1
+PASS Recolección duplicada rechazada: 1
+PASS Marcador actualizado: 1
+PASS Trigger recolecta un punto: SkeletonZombie cristal 2
+PASS Recolección duplicada rechazada: 2
+PASS Marcador actualizado: 2
+PASS Trigger recolecta un punto: SkeletonZombie cristal 3
+PASS Recolección duplicada rechazada: 3
+PASS Marcador actualizado: 3
+PASS Trigger recolecta un punto: SkeletonZombie cristal 4
+PASS Recolección duplicada rechazada: 4
+PASS Marcador actualizado: 4
+PASS Trigger recolecta un punto: SkeletonZombie cristal 5
+PASS Recolección duplicada rechazada: 5
+PASS Marcador actualizado: 5
+PASS Finalización en seis puntos: SkeletonZombie
+PASS Botón reiniciar restaura seis cristales: SkeletonZombie
+PASS Botón menú principal
+PASS Sin errores de ejecución registrados
+
+Errores:

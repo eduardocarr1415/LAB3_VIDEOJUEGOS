@@ -1,0 +1,3 @@
+Escena Arena construida mediante Unity Editor.
+Personajes: 2. Cristales: 6. NetworkManager conservado e inactivo.
+14/12/2026 17:13:08

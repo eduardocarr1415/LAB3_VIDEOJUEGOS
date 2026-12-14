@@ -1,0 +1,6 @@
+PASS Arissa@Idle.fbx: original conservado y copia idéntica
+PASS Arissa@Walking (1).fbx: original conservado y copia idéntica
+PASS Arissa.fbx: original conservado y copia idéntica
+PASS Skeletonzombie T Avelange@Idle.fbx: original conservado y copia idéntica
+PASS Skeletonzombie T Avelange@Walking.fbx: original conservado y copia idéntica
+PASS Skeletonzombie T Avelange.fbx: original conservado y copia idéntica

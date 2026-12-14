@@ -1,0 +1,35 @@
+# Unity: local and regenerated data
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Ll]ogs/
+/UserSettings/
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.user
+*.unitypackage
+*.rar
+*.zip
+# Third-party source assets stay in the private editable delivery, never in this public repository.
+/Assets/pineForset_MayoGames_free/
+/Assets/pineForset_MayoGames_free.meta
+/Assets/Aztech Games/
+/Assets/Aztech Games.meta
+/Assets/Characters/
+/Assets/Characters.meta
+/Assets/TextMesh Pro/
+/Assets/TextMesh Pro.meta
+/Assets/UI/ForestFont.ttf
+/Assets/UI/ForestFont.ttf.meta
+/Assets/UI/ForestFont.asset
+/Assets/UI/ForestFont.asset.meta
+/Assets/UI/Font-LICENSE.txt
+/Assets/UI/Font-LICENSE.txt.meta
+/Assets/UI/Portrait*.png
+/Assets/UI/Portrait*.png.meta
+/Documentation/automation-error.txt
